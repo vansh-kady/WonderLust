@@ -2,7 +2,7 @@
 
 # WanderLust
 
-**Discover and share places to stay across India** — a full-stack web app for browsing travel listings, posting your own stays with photos, and leaving reviews.
+**Discover and share places to stay across World** — a full-stack web app for browsing travel listings, posting your own stays with photos, and leaving reviews.
 
 [![Node.js](https://img.shields.io/badge/Node.js-24-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
 [![Express](https://img.shields.io/badge/Express-5-000000?style=for-the-badge&logo=express&logoColor=white)](https://expressjs.com/)
